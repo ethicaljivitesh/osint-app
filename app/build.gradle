@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'in.cybercell.osintapp'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "in.cybercell.osintapp"
+        minSdk 28          // Android 9 (Pie)
+        targetSdk 36       // raise to 37 (Android 17) once your SDK has that platform installed
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Signed with the debug key so the release APK installs directly.
+            // Replace with your own keystore for Play Store / official distribution.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

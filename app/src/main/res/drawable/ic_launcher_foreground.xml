@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Shield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 L80,35 L80,55 C80,70 69,79 54,84 C39,79 28,70 28,55 L28,35 Z" />
+
+    <!-- Magnifier lens -->
+    <path
+        android:strokeColor="#B00000"
+        android:strokeWidth="4.5"
+        android:fillColor="#00000000"
+        android:pathData="M60,52 A9,9 0 1,1 42,52 A9,9 0 1,1 60,52 Z" />
+
+    <!-- Magnifier handle -->
+    <path
+        android:strokeColor="#B00000"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M57.5,58.5 L66,67" />
+</vector>

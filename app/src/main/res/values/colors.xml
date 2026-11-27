@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="header_red">#C00000</color>
+    <color name="subheader_peach">#FFE4C4</color>
+    <color name="subheader_text">#8B0000</color>
+    <color name="ic_launcher_background">#B00000</color>
+</resources>

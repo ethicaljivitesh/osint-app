@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OSINT APP</string>
+    <string name="subtitle">OSINT FREE RESOURCES — Cyber Cell Department</string>
+    <string name="no_internet">Internet connection required to use this service.</string>
+    <string name="no_browser">No web browser found on this device.</string>
+</resources>
